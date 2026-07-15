@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe - Premium Edition</title>
+    <!-- Google Fonts: Plus Jakarta Sans for ultra-modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Mode Selector -->
+        <div class="mode-selector" id="mode-selector">
+            <button id="btn-pvp" class="mode-btn mode-btn-active">👥 2 Players</button>
+            <button id="btn-ai" class="mode-btn">🤖 vs AI</button>
+        </div>
+
+        <!-- Main Header -->
+        <header class="app-header">
+            <h1 class="game-title">TIC-TAC-TOE</h1>
+            <div id="turn-indicator" class="turn-indicator player-x-active">
+                Turn: <span id="current-player-text">Player X</span>
+            </div>
+        </header>
+
+        <!-- Scoreboard Container -->
+        <section class="scoreboard">
+            <div class="score-card player-x-card" id="card-x">
+                <div class="player-info">
+                    <span class="player-symbol symbol-x">X</span>
+                    <span class="player-label">Player 1</span>
+                </div>
+                <div class="player-score" id="score-x">0</div>
+            </div>
+            <div class="score-card player-o-card" id="card-o">
+                <div class="player-info">
+                    <span class="player-symbol symbol-o">O</span>
+                    <span class="player-label" id="label-o">Player 2</span>
+                </div>
+                <div class="player-score" id="score-o">0</div>
+            </div>
+        </section>
+
+        <!-- Game Board Container -->
+        <main class="board-container">
+            <div class="board" id="game-board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </main>
+
+        <!-- Game Controls -->
+        <footer class="game-controls">
+            <button id="btn-next" class="btn btn-secondary">Next Round</button>
+            <button id="btn-reset" class="btn btn-primary">Reset Game</button>
+        </footer>
+    </div>
+
+    <!-- Win / Draw Modal Overlay -->
+    <div id="result-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-glow"></div>
+            <div class="result-message-container">
+                <h2 id="result-title" class="result-title">Victory!</h2>
+                <div id="winner-celebration" class="winner-celebration">
+                    <span id="winner-symbol" class="winner-symbol symbol-x">X</span>
+                    <span id="result-text" class="result-text">Player X Wins the Round</span>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button id="modal-btn-next" class="btn btn-primary modal-action-btn">Play Next Round</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
